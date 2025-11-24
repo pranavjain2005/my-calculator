@@ -1,2 +1,2 @@
 # My Calculator
-A Python calculator.
+A Python calculator for addition
